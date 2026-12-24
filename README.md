@@ -1,14 +1,39 @@
 # Automated Audit Testing & Working Papers
 
-A fictional Ontario wholesaler with $4.89 million in annual sales. Python reconciles the ASPE financial statements, screens transactions and selects sales for follow-up. Excel shows the audit plan, evidence requests and open findings.
+A Python-powered audit automation tool that applies Canadian CPA Assurance methodology to a simulated $4.89 million wholesale business.
 
-**Start with Dashboard.png**, then open **Audit Report.xlsx**. Seven potential exceptions require investigation. No supporting documents have been vouched and no opinion is expressed.
+![Audit Dashboard](Dashboard.png)
 
-## Reproduce the review
+## Key Results
 
-1. Close the report, dashboard and input workbook. Double-click **Run Audit.cmd** on the configured Windows computer.
-2. Review the five report tabs. The inputs remain unchanged. For a new scenario, edit the blue planning cells in Inputs.xlsx, recalculate in Excel and save before rerunning.
+| Metric | Result |
+|---|---:|
+| Journal entries screened | 422 |
+| Sales records screened | 110 |
+| Purchase records screened | 75 |
+| Potential audit exceptions identified | 7 |
+| Overall materiality | $20,033 |
+| Sales invoices selected for testing | 103 of 106 |
 
-**Sampling** separates high-value and cut-off risks from a seeded random draw. The report explains coverage and why only established sample errors may be projected to the residual population.
+## Key Features
 
-**Implementation** lives in engine. The launcher uses Python, openpyxl, Pillow, Node.js and @oai/artifact-tool from the installed runtime. Run `python -B -m unittest discover -s engine` for regression checks. The private folder is outside the workflow. Exclude it from portfolio distribution.
+- **Audit Planning:** Risk assessment, audit approach and materiality calculations.
+- **Automated Testing:** Identifies potential duplicate invoices, revenue cut-off errors, unrecorded liabilities and unusual journal entries.
+- **Audit Sampling:** Risk-based and random transaction selection.
+- **Audit Findings:** Structured working papers, financial statement implications and recommended follow-up procedures.
+- **Executive Dashboard:** Visual summary of audit results.
+
+## Technologies
+
+Python · Microsoft Excel · OpenAI Codex · Visual Studio Code
+
+## How to Run
+
+1. Download the repository.
+2. Install the required dependencies.
+3. Run `Run Audit.cmd` on a configured Windows computer.
+4. Review the generated `Audit Report.xlsx` and `Dashboard.png`.
+
+---
+
+*Independent portfolio project using simulated financial data. Identified exceptions require further investigation and do not represent confirmed misstatements or an audit opinion.*
